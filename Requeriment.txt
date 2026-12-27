@@ -1,0 +1,6 @@
+requests
+duckdb
+dbt-duckdb
+google-genai
+streamlit
+pandas

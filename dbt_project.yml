@@ -1,0 +1,4 @@
+name: wikipulse
+version: "1.0"
+profile: wikipulse
+model-paths: ["models"]

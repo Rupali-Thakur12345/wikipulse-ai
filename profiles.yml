@@ -1,0 +1,6 @@
+wikipulse:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: wikipulse.duckdb
