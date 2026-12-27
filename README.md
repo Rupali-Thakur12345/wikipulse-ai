@@ -21,4 +21,4 @@ A data pipeline on Wikipedia's live event stream.
 Collected 45,000+ events. Pages about the 71st Arima Kinen horse race
 ranked among those with the most human editors on race day.
 
-![Dashboard](dashboard.png)
+
